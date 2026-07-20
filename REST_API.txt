@@ -1,0 +1,33 @@
+REST (Representational State Transfer) is a software architectural style that was created to describe the design and guide the development of the architecture for the World Wide Web. REST defines a set of constraints for how the architecture of a distributed, Internet-scale hypermedia system, such as the Web, should behave
+
+A REST API works through resources. A resource is an object or piece of data, such as:
+
+Users
+Products
+Orders
+Articles
+
+Each resource has a URL (endpoint).
+
+HTTP Methods in REST APIs
+1. GET — Retrieve data
+2. POST — Create new data
+3. PUT / PATCH — Update data
+4. DELETE — Remove data
+
+
+REST API Response
+
+A server usually returns:
+
+Status code
+
+Examples:
+
+Code	Meaning
+200	Success
+201	Created
+400	Bad request
+401	Unauthorized
+404	Not found
+500	Server error
